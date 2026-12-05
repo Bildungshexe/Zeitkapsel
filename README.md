@@ -1,13 +1,17 @@
-# Zeitwächter des Archivs – Schülerdatei
+# Zeitwächter des Archivs · Schülerversion (Webadresse)
 
-Lernspiel für Geschichte, Klasse 9 (LehrplanPLUS Bayern, Gymnasium, „Das kurze 20. Jahrhundert“).
+Dieses Repository enthält **nur die Schülerdatei** des Spiels „Zeitwächter des Archivs“ (Geschichte, Klasse 9, LehrplanPLUS Bayern, Gymnasium). Aufgaben und Lösungen stecken **nicht** in dieser Datei, sie liegen ausschließlich in der Lehrkraft-Datei (nicht veröffentlicht).
 
-**Internetseite:** https://bildungshexe.github.io/Zeitkapsel/
+## Nutzung
+1. Die Lehrkraft öffnet ihre Lehrkraft-Datei. Die Leitstelle zeigt einen Verbindungscode und einen QR-Code.
+2. Die Lernenden öffnen die Webadresse dieses Repositories (GitHub Pages) oder scannen den QR-Code, tragen Namen oder Kürzel und den Code ein.
+3. In der Leitstelle trägt die Lehrkraft einmal die Webadresse dieses Ordners ein (Feld unter „QR-Code zum Schnelleinstieg“), damit der QR-Code die richtige Adresse enthält.
 
-Die Seite ist die **Schülerdatei**. Sie enthält keine Aufgaben und keine Lösungen. Die Aufgaben liegen in der Lehrkraft-Datei, die auf dem Rechner der Lehrkraft läuft. Schülerinnen und Schüler öffnen die Seite, geben ihren Namen und den Code der Lehrkraft ein und verbinden sich direkt mit der Lehrkraft.
+## Webadresse einschalten (einmalig)
+Im Repository unter *Settings → Pages* „Deploy from a branch“, Branch `main`, Ordner `/ (root)` wählen. Die Adresse lautet dann in der Regel `https://bildungshexe.github.io/Zeitkapsel/` (bitte in den Pages-Einstellungen prüfen).
 
-## Hinweis zu diesem Angebot
-Die Bereitstellung über GitHub ist ein **freiwilliges Zusatzangebot**. Sie ist **nicht Teil des Vertrags** und kann von Bildungshexe **jederzeit eingestellt oder gelöscht werden**, ohne Ankündigung und ohne Anspruch auf Weiterbetrieb. Verlasse dich im Unterricht nicht allein auf diese Internetseite: Die heruntergeladene Schülerdatei aus den Unterlagen funktioniert auch ohne sie.
+## Dateien
+- `index.html`: Einstiegsseite für Lernende
+- `Zeitwaechter_K9_Schueler.html`: die Schülerdatei
 
-## Bilder
-Verwendete Bilder sind gemeinfrei, die Quellen stehen im Spiel unter dem jeweiligen Bild.
+Die Verbindung läuft über PeerJS (öffentlicher Vermittlungsdienst `0.peerjs.com`). Im Schulnetz ohne Internet nutzt die Lehrkraft stattdessen den Spielserver aus dem Lehrkraft-Paket. Dieses GitHub-Angebot ist ein freiwilliges Zusatzangebot, nicht Teil des Vertrags und kann von Bildungshexe jederzeit beendet werden. Lernende tragen am besten nur Kürzel statt Klarnamen ein.
